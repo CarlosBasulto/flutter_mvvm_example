@@ -135,18 +135,8 @@ https://jsonplaceholder.typicode.com/posts
 
 ---
 
-## 📞 Soporte
 
-Si necesitas ampliar el ejemplo con:
-- Clean Architecture  
-- Tests unitarios  
-- POST/PUT/DELETE  
-- Manejo de errores  
-- Navegación  
 
-Solo pídelo y lo generamos.
-
----
 
 ## 📄 Licencia
 
