@@ -64,3 +64,11 @@ fastlane/screenshots
 
 # Logs
 *.log
+
+# Ignorar plataformas generadas automáticamente por Flutter
+/android/
+/ios/
+/macos/
+/windows/
+/linux/
+/web/
